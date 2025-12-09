@@ -1,0 +1,122 @@
+/* === Global Reset & Base === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a; /* Dark background */
+  color: #e0e0e0; /* Default light text */
+  line-height: 1.6;
+}
+
+/* === Hero / Main Heading Section === */
+.hero {
+  background: linear-gradient(135deg, #0a0a0a, #001f3f); /* Dark to subtle neon blue */
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2); /* Subtle neon blue glow */
+}
+
+.hero h1 {
+  color: #00ffff; /* Neon cyan/light-blue for main title */
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 5px rgba(0, 255, 255, 0.6), 0 0 15px rgba(0, 255, 255, 0.3);
+}
+
+.hero p {
+  color: #ffffffffff; /* Light cyan for subtitle */
+  font-size: 1.5rem;
+  text-shadow: 0 0 3px rgba(0, 255, 255, 0.4);
+}
+
+/* === Headings === */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(0, 255, 255, 0.6), 0 0 10px rgba(0, 255, 255, 0.6); /* Replace purple glow with hero blue */
+}
+
+/* === Links === */
+a {
+  color: #00dede; /* Neon cyan */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+a:hover {
+  color: #ff00ff; /* Neon pink on hover */
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* === Buttons === */
+button, .btn {
+  background-color: #7f8c8c; /* White background */
+  color: #000000; /* Black text */
+  border: 1px solid #00ffff; /* Replace purple border with blue */
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover, .btn:hover {
+  background-color: #00ffff; /* Neon blue hover */
+  color: #000;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.6), 0 0 30px rgba(0, 255, 255, 0.6);
+}
+
+/* === Sidebar / Menu === */
+.sidebar {
+  background-color: #111;
+  border-right: 2px solid rgba(0, 255, 255, 0.1); /* Replace purple border with blue */
+}
+.sidebar a {
+  color: #00fff7;
+}
+.sidebar a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* === Card / Chapter Containers === */
+.card, .chapter-box {
+  background-color: #1a1a1a;
+  border-left: 4px solid rgba(0, 255, 255, 0.9); /* Replace purple border with blue */
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.4); /* subtle neon blue glow */
+  border-radius: 12px;
+}
+
+/* === System Mode Box === */
+.system-mode {
+  background-color: #ffffff; /* White background */
+  color: #000000; /* Black text */
+  border: 1px solid rgba(0, 255, 255, 0.4); /* Replace purple border with blue */
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3); /* Subtle neon blue glow */
+  font-weight: bold;
+}
+
+/* === Code / Preformatted Text === */
+pre, code {
+  background-color: #000;
+  color: #00ffea; /* Neon cyan */
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* === Footer === */
+footer {
+  background-color: #111;
+  color: #ccc;
+  border-top: 2px solid rgba(0, 255, 255, 0.6); /* Replace purple with blue */
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* === Misc Neon Accents === */
+.highlight {
+  color: rgba(0, 255, 255, 0.3); /* Replace purple with blue */
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
